@@ -24,11 +24,11 @@ export default function Navbar() {
       <nav className="container flex h-16 items-center justify-between">
         <Link href="/" className="flex items-center" onClick={() => setOpen(false)}>
           <Image
-            src="/images/talenvia-logo-transparent.png"
+            src="/images/talenvia-logo-horizontal.png"
             alt="Talenvia Consulting"
-            width={160}
-            height={44}
-            className="h-11 w-auto object-contain"
+            width={180}
+            height={45}
+            className="h-10 w-auto object-contain"
             priority
           />
         </Link>

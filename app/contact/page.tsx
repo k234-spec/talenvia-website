@@ -118,17 +118,18 @@ export default function ContactPage() {
             </div>
 
             {/* Google Business Profile QR Code */}
-            <div className="rounded-2xl border border-navy-100 bg-white p-5 text-center shadow-sm sm:p-6">
+            <div className="rounded-2xl bg-white p-5 text-center sm:p-6">
               <h3 className="text-xs font-semibold uppercase tracking-wider text-navy-400">
                 Google Business Profile
               </h3>
-              <div className="mx-auto mt-3 max-w-[180px] overflow-hidden rounded-xl border border-navy-100 bg-white p-2 shadow-sm">
+              <div className="mx-auto mt-4 max-w-[260px] transition hover:scale-105">
                 <Image
                   src="/images/google-qr.png"
                   alt="Talenvia Consulting Google QR Code"
-                  width={180}
-                  height={180}
+                  width={260}
+                  height={260}
                   className="h-auto w-full object-contain"
+                  priority
                 />
               </div>
               <p className="mt-3 text-xs text-navy-600">

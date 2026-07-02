@@ -8,12 +8,12 @@ export default function Footer() {
       <div className="container grid gap-10 py-12 sm:grid-cols-2 md:grid-cols-4 md:py-14">
         {/* Brand */}
         <div className="sm:col-span-2 md:col-span-2">
-          <Link href="/" className="inline-block rounded-xl bg-white p-2.5 shadow-sm">
+          <Link href="/" className="inline-block rounded-xl bg-white px-3 py-2 shadow-sm">
             <Image
-              src="/images/talenvia-logo.png"
+              src="/images/talenvia-logo-horizontal.png"
               alt="Talenvia Consulting"
-              width={150}
-              height={40}
+              width={180}
+              height={45}
               className="h-9 w-auto object-contain"
             />
           </Link>
